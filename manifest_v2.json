@@ -6,7 +6,12 @@
     "description": "游戏免费。首次游玩需从网盘下载同名安卓同步器，在手机上解锁一次，之后即可离线游玩。作者可能从同步器下载中获得网盘佣金，用于持续维护和更新游戏。\n隔着牢门，先看清守卫的巡逻路线。等他们靠近再变身，冲破栅栏，赶在下一轮枪响前贴身出拳。整座监狱只有四名持枪守卫，全部击倒即可通关。点地面移动，点角色变身或出拳，底部摇杆可微调走位。\n改编自 Joseph Strong 的 Monster Within，采用 MIT 许可。\n首次使用请让小米运动健康在后台连接设备，腕上打开游戏，在同步器内申请权限并点「解锁游戏」。预览为游戏界面模拟渲染。",
     "preview": [
       "media/1.png",
-      "media/0.png"
+      "media/0.png",
+      "media/pro-cell.png",
+      "media/pro-yard.png",
+      "media/pro-south.png",
+      "media/pro-help.png",
+      "media/pro-result.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.png",
@@ -17,7 +22,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "安卓同步器下载（请先转存）",
+      "url": "https://pan.quark.cn/s/4f64949871c4",
+      "icon": "download"
+    }
+  ],
   "downloads": {
     "xmrw5": {
       "version": "1.0.0",
